@@ -1,0 +1,29 @@
+/* ============================================
+   App Layout - Estrutura principal
+   ============================================ */
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-content {
+  display: flex;
+  flex: 1;
+  min-height: calc(100vh - var(--header-height));
+  margin-top: var(--header-height);
+}
+
+/* Conteúdo principal compensa o sidebar fixo */
+.main-content {
+  flex: 1;
+  margin-left: var(--sidebar-width);
+  overflow-y: auto;
+  overflow-x: hidden;
+  min-height: calc(100vh - var(--header-height));
+}
+
+/* Importar estilos responsivos */
+@import './responsive.css';
+

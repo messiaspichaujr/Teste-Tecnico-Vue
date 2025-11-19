@@ -1,0 +1,6 @@
+/* Importação de todos os arquivos CSS */
+@import './reset.css';
+@import './variables.css';
+@import './utilities.css';
+@import './app.css';
+

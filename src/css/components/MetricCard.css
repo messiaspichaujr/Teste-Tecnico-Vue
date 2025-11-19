@@ -1,0 +1,95 @@
+/* ============================================
+   Metric Card - Cards-resumo estilo fintech
+   ============================================ */
+
+.metric-card {
+  padding: var(--spacing-md);
+  background-color: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-base);
+  position: relative;
+  overflow: hidden;
+}
+
+.metric-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 100%;
+  background-color: var(--primary-color);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.metric-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.metric-card:hover::before {
+  opacity: 1;
+}
+
+.metric-title {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: var(--spacing-sm);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.metric-icon {
+  display: inline-flex;
+  align-items: center;
+  color: var(--primary-color);
+  opacity: 0.7;
+}
+
+.metric-value {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.3px;
+}
+
+/* Variantes de cor */
+.metric-card--blue .metric-icon {
+  color: var(--primary-color);
+}
+
+.metric-card--blue::before {
+  background-color: var(--primary-color);
+}
+
+.metric-card--purple .metric-icon {
+  color: #9333ea;
+}
+
+.metric-card--purple::before {
+  background-color: #9333ea;
+}
+
+.metric-card--orange .metric-icon {
+  color: var(--warning-color);
+}
+
+.metric-card--orange::before {
+  background-color: var(--warning-color);
+}
+
+.metric-card--green .metric-icon {
+  color: var(--success-color);
+}
+
+.metric-card--green::before {
+  background-color: var(--success-color);
+}
+

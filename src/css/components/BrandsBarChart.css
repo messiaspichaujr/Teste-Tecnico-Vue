@@ -1,0 +1,121 @@
+/* ============================================
+   Brands Bar Chart - Bandeiras mais utilizadas
+   Gráfico de barras verticais minimalista estilo fintech
+   ============================================ */
+
+.brands-bar-chart {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Cabeçalho do gráfico */
+.chart-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-xl);
+}
+
+.chart-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.info-icon {
+  width: 16px;
+  height: 16px;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: help;
+  transition: color var(--transition-base);
+}
+
+.info-icon:hover {
+  color: var(--primary-color);
+}
+
+/* Grid de barras verticais - longas, finas e elegantes */
+.brands-grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--spacing-sm);
+  width: 100%;
+  min-height: 220px;
+  padding: var(--spacing-md) 0;
+}
+
+.brand-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+  flex: 1;
+  min-width: 0;
+}
+
+/* Barra vertical longa, fina e elegante */
+.brand-bar-container {
+  width: 100%;
+  max-width: 24px;
+  height: 180px;
+  background-color: var(--bg-tertiary);
+  border-radius: 2px 2px 0 0;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+}
+
+.brand-bar-fill {
+  width: 100%;
+  background-color: var(--primary-color);
+  border-radius: 2px 2px 0 0;
+  transition: height var(--transition-slow) ease-out;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  min-height: 2px;
+}
+
+/* Logo da bandeira abaixo da barra */
+.brand-logo {
+  width: 100%;
+  max-width: 50px;
+  min-height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xs) 0;
+}
+
+.brand-image {
+  max-width: 100%;
+  max-height: 28px;
+  object-fit: contain;
+  filter: grayscale(0);
+}
+
+.brand-placeholder {
+  width: 100%;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+}
+
+.brand-initial {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.2;
+}
+

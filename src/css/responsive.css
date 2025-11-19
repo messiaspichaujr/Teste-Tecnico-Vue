@@ -1,0 +1,305 @@
+/* ============================================
+   Responsividade Mobile - Seguindo protótipo
+   ============================================ */
+
+/* Breakpoint Mobile */
+@media (max-width: 767px) {
+  /* Ajustes gerais */
+  :root {
+    --header-height: 60px;
+    --sidebar-width: 0;
+  }
+
+  /* App Layout */
+  .app-content {
+    margin-top: var(--header-height);
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding-bottom: 80px; /* Espaço para navegação mobile */
+  }
+
+  /* Header Mobile */
+  .header {
+    padding: var(--spacing-md) var(--spacing-lg);
+    height: var(--header-height);
+  }
+
+  .header-left {
+    flex: 1;
+  }
+
+  .logo-container {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    cursor: pointer;
+  }
+
+  .logo-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-full);
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+  }
+
+  .user-info-mobile {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .user-type-mobile {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .user-name-mobile {
+    font-size: 0.875rem;
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+
+  .dropdown-arrow-mobile {
+    color: var(--text-muted);
+    margin-left: auto;
+  }
+
+  .header-right {
+    gap: var(--spacing-lg);
+  }
+
+  .icon-bell {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .user-profile-mobile {
+    display: flex;
+    align-items: center;
+  }
+
+  .user-profile-mobile .avatar {
+    width: 36px;
+    height: 36px;
+    font-size: 0.75rem;
+  }
+
+  /* Esconder elementos desktop no header */
+  .logo-image,
+  .title,
+  .icon-bell-small,
+  .icon-grid,
+  .icon-settings,
+  .user-profile:not(.user-profile-mobile) {
+    display: none;
+  }
+
+  /* Sidebar - esconder em mobile */
+  .sidebar {
+    display: none;
+  }
+
+  /* Dashboard Page */
+  .dashboard-page {
+    padding: var(--spacing-lg);
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    gap: var(--spacing-md);
+    align-items: stretch;
+  }
+
+  .btn-new-charge {
+    width: 100%;
+    justify-content: center;
+    padding: var(--spacing-md) var(--spacing-lg);
+  }
+
+  .filters {
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+  }
+
+  .filter-pill,
+  .date-filters {
+    font-size: 0.8125rem;
+    padding: var(--spacing-sm) var(--spacing-md);
+  }
+
+  .filter-text {
+    font-size: 0.8125rem;
+  }
+
+  .btn-download {
+    width: 36px;
+    height: 36px;
+  }
+
+  /* Faturamento Section */
+  .faturamento-section {
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+  }
+
+  .faturamento-title {
+    font-size: 1rem;
+    margin-bottom: var(--spacing-lg);
+  }
+
+  .faturamento-value {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-sm);
+  }
+
+  .faturamento-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+  }
+
+  .link-wallet {
+    font-size: 0.875rem;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .btn-eye {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: var(--spacing-xs);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .faturamento-growth {
+    font-size: 0.875rem;
+  }
+
+  .chart-container {
+    height: 200px;
+  }
+
+  /* Metrics Cards - Grid 2 colunas */
+  .metrics-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+
+  /* Transfer Alert */
+  .transfer-alert {
+    padding: var(--spacing-lg);
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+
+  .alert-icon {
+    align-self: flex-start;
+  }
+
+  .alert-content {
+    flex: 1;
+  }
+
+  .alert-title {
+    font-size: 0.875rem;
+    margin-bottom: var(--spacing-sm);
+  }
+
+  .alert-description {
+    font-size: 0.8125rem;
+  }
+
+  .btn-authorize {
+    width: 100%;
+    justify-content: center;
+    padding: var(--spacing-md) var(--spacing-lg);
+  }
+
+  /* Status Cards - Grid 2 colunas */
+  .status-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+
+  /* Charts Section */
+  .charts-section {
+    flex-direction: column;
+    gap: var(--spacing-lg);
+  }
+
+  .conversion-charts {
+    width: 100%;
+  }
+
+  .section-title {
+    font-size: 0.875rem;
+    margin-bottom: var(--spacing-md);
+  }
+
+  .donut-charts {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+
+  .brands-chart {
+    width: 100%;
+  }
+
+  /* Help Button - esconder em mobile */
+  .help-btn {
+    display: none;
+  }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .main-content {
+    margin-left: 0;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .metrics-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .status-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop - manter elementos desktop */
+@media (min-width: 768px) {
+  .logo-container,
+  .user-info-mobile,
+  .dropdown-arrow-mobile,
+  .user-profile-mobile {
+    display: none;
+  }
+
+  .mobile-nav {
+    display: none !important;
+  }
+}
+
